@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">SafeMine AI</string>
+  <color name="deep">#0F2A43</color>
+  <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:colorPrimary">@color/deep</item><item name="android:colorPrimaryDark">@color/deep</item>
+    <item name="android:colorAccent">@color/deep</item><item name="android:statusBarColor">@color/deep</item>
+    <item name="android:navigationBarColor">@color/deep</item><item name="android:windowBackground">@color/deep</item>
+  </style>
+</resources>

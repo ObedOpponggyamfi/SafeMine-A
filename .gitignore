@@ -1,0 +1,13 @@
+android/release.jks
+android/keystore-password.txt
+android/build/
+*.apk
+*.idsig
+lib/node_modules/
+test/out/
+*.zip
+*.jks
+*.keystore
+*.smbackup
+*.smx
+keystore-password.txt
